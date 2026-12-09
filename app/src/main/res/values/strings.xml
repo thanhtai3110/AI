@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Ảnh thành Video AI</string>
+    <string name="app_subtitle">Chuyển ảnh nhân vật &amp; kịch bản thành video có lời thoại, phụ đề và chuyển động</string>
+    <string name="step_1_project">1. Dự án &amp; Kịch bản</string>
+    <string name="step_2_scenes">2. Phân cảnh &amp; Khung hình</string>
+    <string name="step_3_preview_export">3. Xem trước &amp; Xuất MP4</string>
+    <string name="btn_upload_photos">Tải ảnh nhân vật (JPG/PNG/WebP)</string>
+    <string name="btn_load_sample">Tải dự án mẫu (4 nhân vật, 3 cảnh)</string>
+    <string name="btn_ai_split_scenes">Phân cảnh bằng AI</string>
+    <string name="btn_add_scene">Thêm cảnh mới</string>
+    <string name="btn_render_single">Tạo thử cảnh này</string>
+    <string name="btn_render_all">Tạo toàn bộ video</string>
+    <string name="btn_export_mp4">Xuất MP4</string>
+    <string name="label_aspect_ratio">Khung hình video</string>
+    <string name="label_script_input">Kịch bản hội thoại</string>
+    <string name="label_draft_saved">Đã tự động lưu bản nháp</string>
+    <string name="label_subtitles_toggle">Phụ đề tiếng Việt</string>
+</resources>

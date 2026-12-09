@@ -1,0 +1,6 @@
+{
+  "name": "Ảnh thành Video AI",
+  "description": "Ứng dụng tải ảnh nhân vật, phân cảnh kịch bản bằng AI, đồng bộ lời thoại, phụ đề tiếng Việt và xuất video MP4.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
